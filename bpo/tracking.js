@@ -1,4 +1,5 @@
 const measurementId = 'G-SBD6L6QFZ4';
+const adsId = 'AW-17685104013';
 const preference = 'iroha-analytics-disabled';
 let disabled = true;
 try { disabled = localStorage.getItem(preference) === 'true'; } catch {}
@@ -19,12 +20,21 @@ if (!disabled && location.protocol === 'https:' && ['iroha-bpo-consult.irohapj-i
   for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid']) {
     if (incoming.has(key)) page.searchParams.set(key,incoming.get(key));
   }
+  gtag('config',adsId,{allow_ad_personalization_signals:false});
   gtag('config',measurementId,{page_location:page.href,allow_google_signals:false,allow_ad_personalization_signals:false});
   document.addEventListener('click',event=>{
     const link=event.target.closest('a');
     if (!link) return;
     if (link.hash==='#contact') gtag('event','contact_open',{service_id:'bpo'});
-    if (['google_form','line'].includes(link.dataset.channel)) gtag('event','contact_click',{service_id:'bpo',contact_channel:link.dataset.channel,transport_type:'beacon'});
+    if (['google_form','line'].includes(link.dataset.channel)) {
+      gtag('event','contact_click',{service_id:'bpo',contact_channel:link.dataset.channel,transport_type:'beacon'});
+      gtag('event','conversion',{
+        send_to: adsId + '/fRkpCPiHi8odEI2L9fBB',
+        value: 1.0,
+        currency: 'JPY',
+        transport_type: 'beacon'
+      });
+    }
   });
   const tag=document.createElement('script');
   tag.async=true;
