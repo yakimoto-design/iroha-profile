@@ -89,3 +89,20 @@
   .hero .home-service-heading { font-size: 32px; }
   .hero .hero-actions .button { font-size: 14px; }
 }
+
+/* AI consulting home and generated service photography */
+.service-photo{background-image:url('../assets/images/services-ai.png');background-size:300% 300%;background-repeat:no-repeat;background-color:#e6f3f4}
+.tile-0{background-position:0% 0%}
+.tile-1{background-position:50% 0%}
+.tile-2{background-position:100% 0%}
+.tile-3{background-position:0% 50%}
+.tile-4{background-position:50% 50%}
+.tile-5{background-position:100% 50%}
+.tile-6{background-position:0% 100%}
+.tile-7{background-position:50% 100%}
+.tile-8{background-position:100% 100%}
+.cover.service-photo{aspect-ratio:3/2}.ai-hero-layout{display:grid;grid-template-columns:1.15fr 1fr;gap:38px;align-items:center}.ai-hero-layout>*{min-width:0}.hero .home-service-heading{font-size:clamp(46px,5.2vw,72px);line-height:1.35;margin:22px 0}.ai-hero-layout .lead{font-size:19px;color:#455f6b;line-height:1.95}.ai-hero-layout .eyebrow{font-size:15px;letter-spacing:2px}.ai-hero-layout .button{font-size:16px;padding:16px 20px}.ai-hero-image{border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 16px 50px #20334112}.ai-hero-image .service-photo{aspect-ratio:3/2}.ai-hero-image p{font-size:14px;font-weight:700;text-align:center;padding:18px 10px;margin:0;color:#24737d}.ai-feature{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;padding:40px;border-radius:24px;background:#edf7f8}.ai-feature .section-lead{font-size:19px;color:#455f6b}.ai-feature .button{font-size:18px}.ai-feature-points article{padding:18px 0;border-bottom:1px solid #cbdfe2}.ai-feature-points article:first-child{padding-top:0}.ai-feature-points article:last-child{border:0;padding-bottom:0}.ai-feature-points h3{margin:0 0 8px;font-size:22px}.ai-feature-points p{margin:0;font-size:16px;color:#455f6b}.card-copy p{color:#4c6573}.resource-tags span{font-size:14px}
+@media(max-width:950px){.ai-hero-layout{grid-template-columns:1fr}.ai-hero-image{max-width:650px}.ai-feature{grid-template-columns:1fr}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.ai-hero-layout{gap:28px}.hero .home-service-heading{font-size:44px;line-height:1.35}.ai-hero-layout .lead{font-size:16px}.hero .hero-actions .button{font-size:16px;width:100%}.ai-hero-layout .eyebrow{font-size:14px;letter-spacing:1.4px}.ai-feature{padding:26px;gap:26px}.ai-feature h2{font-size:26px}.ai-feature .section-lead{font-size:16px}.ai-feature .button{font-size:16px}.product-grid{grid-template-columns:1fr}.ai-hero-image p{font-size:14px}.site-nav{font-size:14px}}
+
+.hero .home-service-heading{font-size:clamp(34px,3.5vw,49px);line-height:1.5;letter-spacing:-.5px}.ai-feature{margin-top:45px;margin-bottom:16px}.ai-feature .terms{line-height:1.85}.ai-feature .eyebrow{font-size:15px;letter-spacing:2px}@media(max-width:620px){.hero .home-service-heading{font-size:30px;line-height:1.55}.ai-feature{margin-top:30px}}

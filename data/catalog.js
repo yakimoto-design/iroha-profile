@@ -1,4 +1,4 @@
-// Generated public catalog. Source: data/catalog.json
+// Public service catalog.
 window.IROHA_CATALOG = {
   "site": {
     "name": "irohaコンサルティング",
@@ -11,113 +11,91 @@ window.IROHA_CATALOG = {
       "label": "すべて"
     },
     {
-      "id": "creation",
-      "label": "動画・制作"
+      "id": "consulting",
+      "label": "経営相談・AI活用"
     },
     {
-      "id": "sales",
-      "label": "営業支援"
+      "id": "training",
+      "label": "AI研修・講座"
     },
     {
       "id": "tools",
-      "label": "業務ツール"
+      "label": "LINE・電話"
+    },
+    {
+      "id": "marketing",
+      "label": "集客・広告"
     },
     {
       "id": "operations",
       "label": "BPO・業務改善"
     },
     {
-      "id": "cost",
-      "label": "コスト見直し"
+      "id": "creation",
+      "label": "Web・動画制作"
     }
   ],
   "services": [
     {
-      "id": "service-video",
-      "category": "creation",
-      "categoryLabel": "動画・制作",
-      "name": "動画制作",
-      "tagline": "資料から、伝わる動画に。",
-      "summary": "商品紹介、機能説明、導入レクチャー。手元の資料から、説明を動画に変えます。",
-      "image": "assets/illustrations/video.svg",
-      "imageAlt": "動画制作のイメージ",
-      "tone": "peach",
-      "href": "video/",
+      "id": "sales-support",
+      "name": "リモート経営コンサルティング",
+      "category": "consulting",
+      "categoryLabel": "経営相談・AI活用",
+      "tagline": "戦略から実行まで、AIで一気通貫に。",
+      "summary": "栃木県の中小企業の経営を、リモートで継続支援。チャットで回数無制限に相談でき、見えてきた課題に合わせてAI導入・研修・制作・実行までご支援します。",
+      "image": "assets/images/services-ai.png",
+      "imageAlt": "経営相談・AI活用の利用場面を表現したイメージ画像",
+      "imageTile": 0,
+      "tone": "mint",
+      "href": "",
       "status": "published",
       "audience": [
-        "サービスの説明をわかりやすくしたい",
-        "何度も繰り返す案内を動画に任せたい"
+        "戦略から実行まで継続して相談できる相手がほしい",
+        "AIを活用して、自社の経営課題や業務を改善したい"
       ],
       "scope": [
-        "構成・台本・動画編集",
-        "AIナレーション・BGM",
-        "MP4形式での納品"
+        "リモートでの継続的な経営相談",
+        "チャットでの相談回数は無制限",
+        "経営課題・優先順位と戦略の整理",
+        "課題に応じたAI導入・研修・制作・実行支援"
       ],
       "relatedServiceIds": [
-        "sales-materials",
-        "web-lp"
+        "line-account",
+        "ads-management"
       ],
-      "source": "https://irohacs.com/video/",
-      "terms": "対応範囲・費用・納期は、ご相談内容に合わせて事前に確認します。",
+      "source": "https://irohacs.com/",
+      "terms": "相談時間帯・返信目安・契約期間・費用は事前に確認します。AI導入・研修・制作・実行の範囲と費用は、課題に合わせて個別にご案内します。",
       "payment": {
         "enabled": false,
         "url": ""
       }
     },
     {
-      "id": "sales-materials",
-      "category": "creation",
-      "categoryLabel": "動画・制作",
-      "name": "営業資料・提案書",
-      "tagline": "選ばれる理由を、資料に。",
-      "summary": "サービスの強みや伝える順番を整理し、営業の場で使える資料にまとめます。",
-      "image": "assets/illustrations/document.svg",
-      "imageAlt": "営業資料・提案書のイメージ",
-      "tone": "lavender",
+      "id": "ai-training",
+      "name": "AI研修・講座",
+      "category": "training",
+      "categoryLabel": "AI研修・講座",
+      "tagline": "学んで終わらず、仕事で使えるAIへ。",
+      "summary": "生成AIの基礎から、実務で使う指示の出し方まで。社員向け研修や講座を、参加者の経験と業務に合わせて設計します。",
+      "image": "assets/images/services-ai.png",
+      "imageAlt": "AI研修・講座の利用場面を表現したイメージ画像",
+      "imageTile": 8,
+      "tone": "mint",
       "href": "",
       "status": "published",
       "audience": [
-        "商談で伝える内容を整理したい",
-        "商品やサービスの魅力を資料にしたい"
+        "社員がAIを使うきっかけをつくりたい",
+        "実際の仕事に沿ってAIの使い方を学びたい"
       ],
       "scope": [
-        "伝える内容と構成の整理",
-        "提案資料・営業資料の制作相談"
+        "目的・対象者に合わせた研修内容の設計",
+        "生成AIの基本と指示の出し方の講座",
+        "メールの下書き・会議の要点整理・資料準備の実践演習",
+        "機密情報の扱い・出力の確認など利用時の注意点"
       ],
       "relatedServiceIds": [
-        "service-video",
-        "sales-support"
-      ],
-      "source": "https://irohacs.com/sales/",
-      "terms": "対応範囲・費用・納期は、ご相談内容に合わせて事前に確認します。",
-      "payment": {
-        "enabled": false,
-        "url": ""
-      }
-    },
-    {
-      "id": "web-lp",
-      "category": "creation",
-      "categoryLabel": "動画・制作",
-      "name": "Webサイト・LP制作",
-      "tagline": "伝える先まで、つくる。",
-      "summary": "サービス紹介や集客の目的に合わせて、Webサイト・LPの制作と改善を支援します。",
-      "image": "assets/illustrations/document.svg",
-      "imageAlt": "Webサイト・LP制作のイメージ",
-      "tone": "cyan",
-      "href": "",
-      "status": "published",
-      "audience": [
-        "サービスを紹介するページが必要",
-        "制作と集客をつなげたい"
-      ],
-      "scope": [
-        "Webサイト・LPの制作相談",
-        "掲載情報と導線の整理"
-      ],
-      "relatedServiceIds": [
-        "service-video",
-        "sales-materials"
+        "line-account",
+        "ads-management"
       ],
       "source": "https://irohacs.com/",
       "terms": "対応範囲・費用・納期は、ご相談内容に合わせて事前に確認します。",
@@ -127,30 +105,33 @@ window.IROHA_CATALOG = {
       }
     },
     {
-      "id": "sales-support",
-      "category": "sales",
-      "categoryLabel": "営業支援",
-      "name": "営業戦略・営業支援",
-      "tagline": "売上につながる動きを、一緒に。",
-      "summary": "営業戦略、営業資料、リスト、トーク、管理シート。準備から実行・分析まで、必要な支援をひとつからご相談いただけます。",
-      "image": "assets/illustrations/target.svg",
-      "imageAlt": "営業戦略・営業支援のイメージ",
+      "id": "line-account",
+      "name": "LINE公式アカウント作成",
+      "category": "tools",
+      "categoryLabel": "LINE・電話",
+      "tagline": "お客様との接点を、LINEに。",
+      "summary": "アカウントの開設からプロフィール、リッチメニュー、あいさつメッセージまで。問い合わせや予約につながる導線を整えます。",
+      "image": "assets/images/services-ai.png",
+      "imageAlt": "LINE公式アカウント作成の利用場面を表現したイメージ画像",
+      "imageTile": 1,
       "tone": "mint",
-      "href": "sales/",
+      "href": "",
       "status": "published",
       "audience": [
-        "営業の進め方を見直したい",
-        "社内だけでは実行が追いつかない"
+        "お店や会社のLINE公式アカウントを始めたい",
+        "問い合わせや予約への案内を整理したい"
       ],
       "scope": [
-        "ターゲット・営業活動の整理",
-        "実行と改善に向けた支援"
+        "アカウント開設・初期設定の支援",
+        "プロフィール・あいさつメッセージの設定",
+        "リッチメニューの制作・設定",
+        "問い合わせ・予約への導線整理"
       ],
       "relatedServiceIds": [
-        "sales-sfa",
-        "sales-materials"
+        "sales-support",
+        "ai-training"
       ],
-      "source": "https://irohacs.com/sales/",
+      "source": "https://irohacs.com/",
       "terms": "対応範囲・費用・納期は、ご相談内容に合わせて事前に確認します。",
       "payment": {
         "enabled": false,
@@ -158,30 +139,66 @@ window.IROHA_CATALOG = {
       }
     },
     {
-      "id": "sales-sfa",
+      "id": "zoom-phone",
+      "name": "Zoom Phone",
       "category": "tools",
-      "categoryLabel": "業務ツール",
-      "name": "営業管理・業務ツール",
-      "tagline": "見える化して、次の行動へ。",
-      "summary": "顧客や案件、月末の着地予測。現場で使う情報をまとめ、業務に合う形を考えます。",
-      "image": "assets/illustrations/chart.svg",
-      "imageAlt": "営業管理・業務ツールのイメージ",
-      "tone": "cyan",
-      "href": "",
+      "categoryLabel": "LINE・電話",
+      "tagline": "会社の電話を、もっと使いやすく。",
+      "summary": "会社の電話をPCやスマートフォンで受けられる環境へ。現在の利用状況を確認し、Zoom Phoneの導入・運用を支援します。",
+      "image": "assets/images/services-ai.png",
+      "imageAlt": "Zoom Phoneの利用場面を表現したイメージ画像",
+      "imageTile": 2,
+      "tone": "mint",
+      "href": "zoom-phone/",
       "status": "published",
       "audience": [
-        "案件や予算をまとめて把握したい",
-        "業務に合わせた管理方法を考えたい"
+        "外出先や在宅でも会社の電話を受けたい",
+        "電話の運用を見直したい"
       ],
       "scope": [
-        "管理項目と業務フローの整理",
-        "営業管理・業務ツールの制作相談"
+        "現在の電話環境・必要機能の確認",
+        "導入プラン・番号の利用条件の確認",
+        "初期設定・運用ルールの整理"
       ],
       "relatedServiceIds": [
         "sales-support",
-        "bpo"
+        "ai-training"
       ],
-      "source": "original/screenshots/02-products.png",
+      "source": "https://irohacs.com/",
+      "terms": "対応範囲・費用・納期は、ご相談内容に合わせて事前に確認します。",
+      "payment": {
+        "enabled": false,
+        "url": ""
+      }
+    },
+    {
+      "id": "ads-management",
+      "name": "広告運用代行",
+      "category": "marketing",
+      "categoryLabel": "集客・広告",
+      "tagline": "届けたいお客様に、広告を届ける。",
+      "summary": "Google・Metaなどの広告を、目的と予算に合わせて設計。配信準備から運用、結果の確認と改善まで支援します。",
+      "image": "assets/images/services-ai.png",
+      "imageAlt": "広告運用代行の利用場面を表現したイメージ画像",
+      "imageTile": 3,
+      "tone": "mint",
+      "href": "",
+      "status": "published",
+      "audience": [
+        "広告を始めたいが運用する人がいない",
+        "配信結果を見ながら集客を改善したい"
+      ],
+      "scope": [
+        "目的・ターゲット・予算の整理",
+        "広告アカウント・配信設定の支援",
+        "広告文・クリエイティブの制作相談",
+        "配信状況の確認・レポート・改善提案"
+      ],
+      "relatedServiceIds": [
+        "sales-support",
+        "ai-training"
+      ],
+      "source": "https://irohacs.com/",
       "terms": "対応範囲・費用・納期は、ご相談内容に合わせて事前に確認します。",
       "payment": {
         "enabled": false,
@@ -195,8 +212,8 @@ window.IROHA_CATALOG = {
       "name": "BPO・業務整理",
       "tagline": "抱えている仕事を、整理する。",
       "summary": "経理・営業事務・人事総務など、日々の事務を任せられるところから。業務の棚卸しから運用・改善の相談まで対応します。",
-      "image": "assets/illustrations/people.svg",
-      "imageAlt": "BPO・業務整理のイメージ",
+      "image": "assets/images/services-ai.png",
+      "imageAlt": "BPO・業務整理の作業風景を表現したイメージ画像",
       "tone": "blue",
       "href": "bpo/",
       "status": "published",
@@ -209,49 +226,121 @@ window.IROHA_CATALOG = {
         "提携先と連携した運用の相談"
       ],
       "relatedServiceIds": [
-        "sales-sfa",
-        "cost-review"
+        "sales-support",
+        "ai-training"
       ],
       "source": "https://irohacs.com/bpo/",
       "terms": "対応範囲・費用・納期は、ご相談内容に合わせて事前に確認します。",
       "payment": {
         "enabled": false,
         "url": ""
-      }
+      },
+      "imageTile": 4
     },
     {
-      "id": "cost-review",
-      "category": "cost",
-      "categoryLabel": "コスト見直し",
-      "name": "通信・コスト見直し",
-      "tagline": "毎月の支払いから、見直す。",
-      "summary": "電話・通信や日々の業務負担を確認し、使い方に合う見直し方を探ります。",
-      "image": "assets/illustrations/chart.svg",
-      "imageAlt": "通信・コスト見直しのイメージ",
-      "tone": "pink",
+      "id": "web-lp",
+      "category": "creation",
+      "categoryLabel": "Web・動画制作",
+      "name": "Webサイト・LP制作",
+      "tagline": "伝える先まで、つくる。",
+      "summary": "サービス紹介や集客の目的に合わせて、Webサイト・LPの制作と改善を支援します。",
+      "image": "assets/images/services-ai.png",
+      "imageAlt": "Webサイト・LP制作の作業風景を表現したイメージ画像",
+      "tone": "cyan",
       "href": "",
       "status": "published",
       "audience": [
-        "電話や通信の運用を見直したい",
-        "毎月の支出を整理したい"
+        "サービスを紹介するページが必要",
+        "制作と集客をつなげたい"
       ],
       "scope": [
-        "通信・電話業務の見直し相談",
-        "Zoom Phoneなどの導入・運用相談"
+        "Webサイト・LPの制作相談",
+        "掲載情報と導線の整理"
       ],
       "relatedServiceIds": [
-        "bpo",
-        "sales-sfa"
+        "sales-support",
+        "ai-training"
       ],
-      "source": "https://irohacs.com/cost/",
+      "source": "https://irohacs.com/",
       "terms": "対応範囲・費用・納期は、ご相談内容に合わせて事前に確認します。",
       "payment": {
         "enabled": false,
         "url": ""
-      }
+      },
+      "imageTile": 5
+    },
+    {
+      "id": "service-video",
+      "category": "creation",
+      "categoryLabel": "Web・動画制作",
+      "name": "動画制作",
+      "tagline": "資料から、伝わる動画に。",
+      "summary": "商品紹介、機能説明、導入レクチャー。手元の資料から、説明を動画に変えます。",
+      "image": "assets/images/services-ai.png",
+      "imageAlt": "動画制作の作業風景を表現したイメージ画像",
+      "tone": "peach",
+      "href": "video/",
+      "status": "published",
+      "audience": [
+        "サービスの説明をわかりやすくしたい",
+        "何度も繰り返す案内を動画に任せたい"
+      ],
+      "scope": [
+        "構成・台本・動画編集",
+        "AIナレーション・BGM",
+        "MP4形式での納品"
+      ],
+      "relatedServiceIds": [
+        "sales-support",
+        "ai-training"
+      ],
+      "source": "https://irohacs.com/video/",
+      "terms": "対応範囲・費用・納期は、ご相談内容に合わせて事前に確認します。",
+      "payment": {
+        "enabled": false,
+        "url": ""
+      },
+      "imageTile": 6
     }
   ],
   "contents": [
+    {
+      "id": "sales-support-guide",
+      "title": "リモートで、経営の相談相手に。",
+      "summary": "チャットで回数無制限に相談。課題を整理し、戦略からAI導入・制作・実行へつなげます。",
+      "typeLabel": "サービス案内",
+      "status": "published",
+      "href": "service.html?service=sales-support",
+      "serviceIds": [
+        "sales-support"
+      ],
+      "sections": []
+    },
+    {
+      "id": "ai-training-guide",
+      "title": "社員向けのAI研修・講座",
+      "summary": "生成AIの基礎と、日々の仕事に沿った実践を組み合わせます。",
+      "typeLabel": "サービス案内",
+      "status": "published",
+      "href": "service.html?service=ai-training",
+      "serviceIds": [
+        "ai-training"
+      ],
+      "sections": []
+    },
+    {
+      "id": "line-account-guide",
+      "title": "課題に合わせて、実行まで支援",
+      "summary": "LINE公式アカウント作成や広告運用など、相談から見えてきた課題に応じた支援をご案内します。",
+      "typeLabel": "支援メニュー",
+      "status": "published",
+      "href": "index.html#services",
+      "serviceIds": [
+        "line-account",
+        "ads-management"
+      ],
+      "sections": []
+    },
     {
       "id": "video-samples",
       "title": "動画の完成イメージを見る",
@@ -273,7 +362,6 @@ window.IROHA_CATALOG = {
       "summary": "営業の計画から実行まで。既存の営業支援ページで対応内容をご覧いただけます。",
       "serviceIds": [
         "sales-support",
-        "sales-materials",
         "web-lp"
       ],
       "href": "https://irohacs.com/sales/",
@@ -287,7 +375,7 @@ window.IROHA_CATALOG = {
       "typeLabel": "サービス案内",
       "summary": "電話・通信や業務負担など、見直しの対象を既存の案内ページで確認できます。",
       "serviceIds": [
-        "cost-review",
+        "zoom-phone",
         "bpo"
       ],
       "href": "https://irohacs.com/cost/",
@@ -301,7 +389,7 @@ window.IROHA_CATALOG = {
       "typeLabel": "note記事",
       "summary": "Zoom Phoneを含む13サービスの特徴と、用途に合わせた比較の軸、料金を比べるときの確認点をまとめています。",
       "serviceIds": [
-        "cost-review"
+        "zoom-phone"
       ],
       "href": "https://note.com/iroha_project/n/nfde495572695",
       "status": "published",
@@ -314,7 +402,7 @@ window.IROHA_CATALOG = {
       "typeLabel": "note記事",
       "summary": "電話番号、利用者と端末、費用、必要な機能、切替の段取り。見積もり相談の前に整理したい5項目を確認できます。",
       "serviceIds": [
-        "cost-review"
+        "zoom-phone"
       ],
       "href": "https://note.com/iroha_project/n/nbea06ba97646",
       "status": "published",
@@ -327,7 +415,7 @@ window.IROHA_CATALOG = {
       "typeLabel": "note記事",
       "summary": "Zoom Phoneの特徴や競合との違いを紹介。100名規模の仮定に基づく試算と、社用携帯を残す場合の費用の考え方を解説します。",
       "serviceIds": [
-        "cost-review"
+        "zoom-phone"
       ],
       "href": "https://note.com/iroha_project/n/n7781488e137f",
       "status": "published",
