@@ -140,3 +140,8 @@
 @media(max-width:950px){.ai-hero-layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}.ai-hero-image{max-width:none;width:100%}}
 @media(max-width:700px){.ai-hero-layout{grid-template-columns:1fr;gap:24px}.ai-hero-image{width:100%;max-width:520px;justify-self:center}.remote-benefits img{width:100%;max-width:none;max-height:none}.collection .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.collection .cover.service-photo{width:100%;height:auto;aspect-ratio:3/2}}
 @media(max-width:480px){.collection .product-grid{grid-template-columns:1fr;gap:28px}.collection .cover.service-photo{width:100%;height:auto;aspect-ratio:3/2}.ai-hero-image{max-width:none}}
+
+/* Transparent monthly consulting plan. */
+.consulting-price{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:44px;background:#eff8f8;border:1px solid #b8dfe1;border-radius:22px;padding:30px 36px;margin:30px 0 36px}
+.consulting-price p{margin:0}.price-label{font-size:16px;font-weight:700;color:#247b83}.price-amount{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;line-height:1.4}.price-amount strong{font-size:52px;color:#176e78;letter-spacing:-1px}.price-amount strong span{font-size:24px;margin-left:5px}.price-tax,.price-total{font-size:16px;color:#455f6b}.consulting-price ul{padding-left:22px;margin:0;font-size:18px;line-height:1.9}.consulting-price li+li{margin-top:8px}
+@media(max-width:700px){.consulting-price{grid-template-columns:1fr;gap:20px;padding:26px}.price-amount strong{font-size:44px}.consulting-price ul{font-size:16px}}
