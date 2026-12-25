@@ -82,7 +82,7 @@ window.IROHA_CATALOG = {
       "imageAlt": "AI研修・講座の活用場面のイラスト",
       "imageTile": 8,
       "tone": "mint",
-      "href": "",
+      "href": "ai-training.html",
       "status": "published",
       "audience": [
         "社員がAIを使うきっかけをつくりたい",
@@ -323,7 +323,7 @@ window.IROHA_CATALOG = {
       "summary": "生成AIの基礎と、日々の仕事に沿った実践を組み合わせます。",
       "typeLabel": "サービス案内",
       "status": "published",
-      "href": "service.html?service=ai-training",
+      "href": "ai-training.html",
       "serviceIds": [
         "ai-training"
       ],
