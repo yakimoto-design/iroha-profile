@@ -10,14 +10,15 @@ const serviceUrl=s=>safeUrl(s.href)||`service.html?service=${encodeURIComponent(
 const contentUrl=c=>safeUrl(c.href)||`content.html?item=${encodeURIComponent(c.id)}`;
 const contact=safeUrl(data.site.contactUrl)||'contact.html';
 const serviceContact=s=>`${contact}${contact.includes('?')?'&':'?'}service=${encodeURIComponent(s.id)}`;
-const cover=s=>{const src=safePath(s.image);if(src&&Number.isInteger(s.imageTile)&&s.imageTile>=0&&s.imageTile<9)return `<div class="cover photo service-photo tile-${s.imageTile}" role="img" aria-label="${esc(s.imageAlt)}"></div>`;return `<div class="cover photo">${src?`<img src="${esc(src)}" alt="${esc(s.imageAlt)}" loading="lazy">`:''}</div>`;};
+const cover=s=>{const src=safePath(s.image);if(src&&Number.isInteger(s.imageTile)&&s.imageTile>=0&&s.imageTile<9)return `<div class="cover service-photo tile-${s.imageTile}" role="img" aria-label="${esc(s.imageAlt)}"></div>`;return `<div class="cover photo">${src?`<img src="${esc(src)}" alt="${esc(s.imageAlt)}" loading="lazy">`:''}</div>`;};
 const card=s=>`<a class="product-card" href="${esc(serviceUrl(s))}">${cover(s)}<div class="card-copy"><span class="category">${esc(s.categoryLabel)}</span><h3>${esc(s.name)}</h3><p>${esc(s.summary)}</p><span class="card-action">${s.id==='service-video'?'制作例・料金を見る':'サービス内容を見る'}</span></div></a>`;
 const resource=c=>`<a class="resource-card" href="${esc(contentUrl(c))}"><span class="category">${esc(c.typeLabel)}</span><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p><span class="resource-tags">${c.serviceIds.map(id=>services.find(s=>s.id===id)).filter(Boolean).map(s=>`<span>${esc(s.name)}</span>`).join('')}</span><span class="text-link">詳しく見る</span></a>`;
 const grid=document.getElementById('service-grid');
 if(grid){
 const priority = new Map([['sales-support',0],['ai-training',1],['line-account',2],['zoom-phone',3],['ads-management',4],['bpo',5],['web-lp',6],['service-video',7]]);
-const orderedServices = [...services].sort((a, b) =>
-  (priority.get(a.id) ?? 3) - (priority.get(b.id) ?? 3)
+const menuServices = grid.dataset.supplemental ? services.filter(s=>s.id!=='sales-support') : services;
+const orderedServices = [...menuServices].sort((a, b) =>
+  (priority.get(a.id) ?? 8) - (priority.get(b.id) ?? 8)
 );
 const filters=document.querySelector('[aria-label="サービスカテゴリー"]');if(filters)filters.innerHTML=data.categories.map(c=>`<button type="button" class="filter${c.id==='all'?' active':''}" data-filter="${esc(c.id)}" aria-pressed="${c.id==='all'?'true':'false'}">${esc(c.label)}</button>`).join('');const render=filter=>{const visible=orderedServices.filter(s=>filter==='all'||s.category===filter);grid.innerHTML=visible.length?visible.map(card).join(''):'<div class="empty"><h3>サービスをご案内する準備をしています</h3></div>';document.getElementById('result-count').textContent=`${visible.length}件のサービス`;};document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(b=>{const active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});render(button.dataset.filter);}));render('all');}
 const contentGrid=document.getElementById('content-grid');
