@@ -128,3 +128,15 @@
 @media(max-width:950px){.remote-benefits{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.remote-benefits h3{font-size:21px}.collection .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.remote-benefits{grid-template-columns:1fr;gap:30px}.remote-benefits img{max-width:360px;max-height:220px;margin:0 auto 16px}.remote-benefits h3{font-size:22px}.remote-benefits p{font-size:16px}.collection .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}.collection .cover.service-photo{width:144px;height:96px}.collection .card-copy h3{font-size:19px}.collection .card-copy p{font-size:16px}.collection .category{font-size:14px}.remote-main>.terms{text-align:left}.ai-hero-image{max-width:260px}}
 @media(max-width:380px){.collection .product-grid{grid-template-columns:1fr}.collection .cover.service-photo{width:144px;height:96px}}
+
+/* Balance illustration sizes with the text and fill each menu column. */
+.ai-hero-layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center}
+.ai-hero-image{width:100%;max-width:none;justify-self:stretch}
+.consulting-manga{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.ai-hero-image p{font-size:14px;padding:14px 4px;margin:0}
+.remote-benefits img{width:100%;height:auto;aspect-ratio:3/2;max-height:none;object-fit:contain}
+.collection .cover.service-photo{width:100%;height:auto;max-width:none;aspect-ratio:3/2;margin:0 0 18px;align-self:stretch}
+.collection .product-grid{gap:30px 24px}
+@media(max-width:950px){.ai-hero-layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}.ai-hero-image{max-width:none;width:100%}}
+@media(max-width:700px){.ai-hero-layout{grid-template-columns:1fr;gap:24px}.ai-hero-image{width:100%;max-width:520px;justify-self:center}.remote-benefits img{width:100%;max-width:none;max-height:none}.collection .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.collection .cover.service-photo{width:100%;height:auto;aspect-ratio:3/2}}
+@media(max-width:480px){.collection .product-grid{grid-template-columns:1fr;gap:28px}.collection .cover.service-photo{width:100%;height:auto;aspect-ratio:3/2}.ai-hero-image{max-width:none}}
